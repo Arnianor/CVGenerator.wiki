@@ -34,4 +34,4 @@
 	8. Education
 	9. Notes
 
-*  designates an optional section
+\* designates an optional section
